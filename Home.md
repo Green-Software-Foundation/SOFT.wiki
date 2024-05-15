@@ -1,4 +1,4 @@
-## Organisational[ usage of Software Emissions](https://github.com/Green-Software-Foundation/organisation-usage-of-software-emissions#organisation-usage-of-software-emissions) - Scope Document
+## TOSS (fka Organisational[ usage of Software Emissions](https://github.com/Green-Software-Foundation/organisation-usage-of-software-emissions#organisation-usage-of-software-emissions)) - Scope Document
 
 ### [Related issues:](https://github.com/Green-Software-Foundation/organisation-usage-of-software-emissions#related-issues)
 
