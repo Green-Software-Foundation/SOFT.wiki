@@ -23,7 +23,7 @@ Each workshop will run between 14:00 - 15:00 UTC.
 
 # Who
 
-Participant | Member Organisation | Role | WS1 | WS2 | WS3 | WS4 | WS5 | WS6 |
+Participant | Organisation | Role | WS1 | WS2 | WS3 | WS4 | WS5 | WS6 |
 -- | -- | -- | -- | -- | -- | -- | -- | -- |
 
 
