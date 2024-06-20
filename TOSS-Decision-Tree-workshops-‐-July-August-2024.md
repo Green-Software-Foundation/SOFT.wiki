@@ -8,6 +8,8 @@
 
 ### Success will mean:
 
+* Decision trees (near) completed for all four pillars
+
 # When
 
 The workshops will run on:
