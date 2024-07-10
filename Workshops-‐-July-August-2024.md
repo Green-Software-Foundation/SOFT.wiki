@@ -2,11 +2,11 @@
 
 We are running a series of virtual workshops to shape the future of our [Transforming Organisational Software Sustainability (TOSS) project](https://github.com/Green-Software-Foundation/toss).
 
-### We want to:
+## We want to
+
+Build out the decision tree frameworks for all four pillars - Strategy, Implementation, Operational, Compliance and Regulations.
 
 The TOSS project team is actively developing a framework that encapsulates an underlying methodology and decision trees for organisations to 1) Embed 2) Transform and 3) Use software emissions data to help achieve their Net Zero targets. The framework provides companies with an approach to build a future-proof foundation for continuous improvement and change management regarding the sustainable development and use of their software operations.
-
-Build out the decision tree framework for all four pillars - Strategy, Implementation, Operational, Compliance and Regulations.
 
 # When
 
@@ -49,7 +49,7 @@ Peter Dushkin | Accenture | Solutions Architect | | | | | | |
 * We will collaborate using Miro. The board will be publicly accessible for those not able to attend
 * Pre-reading will be provided for those attending to ensure we are able to get the most from our time together
 
-## Session Outlines
+# Sessions
 
 ### Orientation of TOSS
 What is TOSS, why we are doing this project and plan for the workshops
