@@ -28,12 +28,20 @@ https://github.com/Green-Software-Foundation/toss/discussions/21
 
 Participant | Member Organisation | Role | WS1 | WS2 | WS3 | WS4 | WS5 | WS6 |
 -- | -- | -- | -- | -- | -- | -- |
-Pindy Bhullar | UBS | TOSS Project Lead | | | | | | |
-Pindy Bhullar | UBS | TOSS Project Lead | | | | | | |
-Pindy Bhullar | UBS | TOSS Project Lead | | | | | | |
-Pindy Bhullar | UBS | TOSS Project Lead | | | | | | |
-Pindy Bhullar | UBS | TOSS Project Lead | | | | | | |
-Pindy Bhullar | UBS | TOSS Project Lead | | | | | | |
+Sean O'Keefe | Microsoft | TOSS Project Lead | | | | | | |
+Sean Mcilroy | GSF | TOSS Project Manager | | | | | | |
+Clemens Kunwald | Ausy Technologies | Senior Software Architect | | | | | | |
+Guillaume Bertello | Amadeus | Payment Engineering Ambassador | | | | | | |
+Leila Lhardy | Amadeus | Senior Product Owner | | | | | | |
+Florent Morel | Amadeus | GreenIT Practitioner | | | | | | |
+Daniel Vaughan | Mastercard | Director, Software Engineering | | | | | | |
+Héctor Tortosa | ThoughtWorks | Tech Lead | | | | | | |
+Srinivasan Rakhunathan | Microsoft | Senior Program Manager | | | | | | |
+Philipp Quaet-Faslem | Siemens | User Experience Designer | | | | | | |
+Antje Finger | Evosoft (Siemens) | Sustainability Manager | | | | | | |
+Birthe Boehm | Siemens | Senior Key Expert Engineer | | | | | | |
+Mauricio Bitencourt | Siemens | Engagement Manager | | | | | | |
+Peter Dushkin | Accenture | Solutions Architect | | | | | | |
 
 
 # How
