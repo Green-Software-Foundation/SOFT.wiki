@@ -27,7 +27,7 @@ https://github.com/Green-Software-Foundation/toss/discussions/21
 
 
 Participant | Member Organisation | Role | WS1 | WS2 | WS3 | WS4 | WS5 | WS6 |
--- | -- | -- | -- | -- | -- | -- |
+-- | -- | -- | -- | -- | -- | -- | -- | -- |
 Sean O'Keefe | Microsoft | TOSS Project Lead | | | | | | |
 Sean Mcilroy | GSF | TOSS Project Manager | | | | | | |
 Clemens Kunwald | Ausy Technologies | Senior Software Architect | | | | | | |
