@@ -43,20 +43,33 @@ Birthe Boehm | Siemens | Senior Key Expert Engineer | | | | | | |
 Mauricio Bitencourt | Siemens | Engagement Manager | | | | | | |
 Peter Dushkin | Accenture | Solutions Architect | | | | | | |
 
-
 # How
 
 * We will run virtual workshops over Zoom
 * We will collaborate using Miro. The board will be publicly accessible for those not able to attend
-* A participant pack will be provided for those attending to ensure we are able to get the most from our time together
+* Pre-reading will be provided for those attending to ensure we are able to get the most from our time together
 
-## Outline
+## Session Outlines
 
-* **Workshop 1:** Aligning around a design challenge by spending some time thinking about and discussing the needs of a person who wants to use the Patterns.
-* **Workshop 2:** Having decided what our user looks like we'll focus on what that they are trying to do with the Patterns - what problem are they trying to solve and why? What do they need help with?
-* **Workshop 3:** 
-* **Workshop 4:** 
+### Orientation of TOSS
+What is TOSS, why we are doing this project and plan for the workshops
+Discuss each pillars and go through the decision tree
 
-## Workshop Introduction
+### Development of the Strategy
+Quick refresher of the draft of the pillar - Review the draft and then enable teams to contribute to the strategy pillar decision tree process
 
-https://docs.google.com/presentation/d/e/2PACX-1vRr_lZ2rQiMQe0IRHEbeupajKHfW18cHTPZj5NdqMP_qyiyvKI8CtdpNy8EveYBKzSAMu4OZb1RWvkP/pub?start=false&loop=true&delayms=5000
+### Development of the Implementation
+Review the draft and then enable teams to contribute to the implementation pillar decision tree process
+
+### Development of the Operational
+Review the draft and then enable teams to contribute to the operational pillar decision tree process
+
+### Development of the Compliance and Regulations
+Review the draft and then enable teams to contribute to the compliance and regulations pillar decision tree process
+
+### Summary Session
+Provide the team with the summaries of each pillar discussions.
+Next steps for core team to create final version and share their outputs.
+
+
+
