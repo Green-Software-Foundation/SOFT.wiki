@@ -34,6 +34,7 @@ Clemens Kunwald | Ausy Technologies | Senior Software Architect | | | | | | |
 Guillaume Bertello | Amadeus | Payment Engineering Ambassador | | | | | | |
 Leila Lhardy | Amadeus | Senior Product Owner | | | | | | |
 Florent Morel | Amadeus | GreenIT Practitioner | | | | | | |
+Sreenivasan Lakshminarayanan | Amadeus | Lead Principal Engineer | | | | | | |
 Daniel Vaughan | Mastercard | Director, Software Engineering | | | | | | |
 Héctor Tortosa | ThoughtWorks | Tech Lead | | | | | | |
 Srinivasan Rakhunathan | Microsoft | Senior Program Manager | | | | | | |
