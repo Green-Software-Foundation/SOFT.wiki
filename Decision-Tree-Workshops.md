@@ -28,22 +28,23 @@ https://github.com/Green-Software-Foundation/toss/discussions/21
 
 Participant | Member | Role | WS1 | WS2 | WS3 | WS4 | WS5 | WS6 |
 -- | -- | -- | -- | -- | -- | -- | -- | -- |
-Sean O'Keefe | Microsoft | TOSS Project Lead | | | | | | |
-Sean Mcilroy | GSF | TOSS Project Manager | | | | | | |
-Clemens Kunwald | Ausy Technologies | Senior Software Architect | | | | | | |
-Guillaume Bertello | Amadeus | Payment Engineering Ambassador | | | | | | |
-Leila Lhardy | Amadeus | Senior Product Owner | | | | | | |
-Florent Morel | Amadeus | GreenIT Practitioner | | | | | | |
-Sreenivasan Lakshminarayanan | Amadeus | Lead Principal Engineer | | | | | | |
-Daniel Vaughan | Mastercard | Director, Software Engineering | | | | | | |
-Héctor Tortosa | ThoughtWorks | Tech Lead | | | | | | |
-Srinivasan Rakhunathan | Microsoft | Senior Program Manager | | | | | | |
-Philipp Quaet-Faslem | Siemens | User Experience Designer | | | | | | |
-Antje Finger | Evosoft (Siemens) | Sustainability Manager | | | | | | |
-Birthe Boehm | Siemens | Senior Key Expert Engineer | | | | | | |
-Mauricio Bitencourt | Siemens | Engagement Manager | | | | | | |
-Peter Dushkin | Accenture | Solutions Architect | | | | | | |
-Mohamed Toufik Ailane | Siemens | PhD Researcher | | | | | | |
+Sean O'Keefe | Microsoft | TOSS Project Lead | Y | | | | | |
+Sean Mcilroy | GSF | TOSS Project Manager | Y | | | | | |
+Clemens Kunwald | Ausy Technologies | Senior Software Architect | Y | | | | | |
+Guillaume Bertello | Amadeus | Payment Engineering Ambassador | Y | | | | | |
+Leila Lhardy | Amadeus | Senior Product Owner | Y | | | | | |
+Florent Morel | Amadeus | GreenIT Practitioner | Y | | | | | |
+Sreenivasan Lakshminarayanan | Amadeus | Lead Principal Engineer | Y | | | | | |
+Daniel Vaughan | Mastercard | Director, Software Engineering | Y | | | | | |
+Héctor Tortosa | ThoughtWorks | Tech Lead | Y | | | | | |
+Srinivasan Rakhunathan | Microsoft | Senior Program Manager | Y | | | | | |
+Philipp Quaet-Faslem | Siemens | User Experience Designer | N | | | | | |
+Antje Finger | Evosoft (Siemens) | Sustainability Manager | Y | | | | | |
+Birthe Boehm | Siemens | Senior Key Expert Engineer | Y | | | | | |
+Mauricio Bitencourt | Siemens | Engagement Manager | N | | | | | |
+Peter Dushkin | Accenture | Solutions Architect | Y | | | | | |
+Mohamed Toufik Ailane | Siemens | PhD Researcher | Y | | | | | |
+Roberto Vergallo | University of Salento | Engineer | Y | | | | | |
 
 # How
 
