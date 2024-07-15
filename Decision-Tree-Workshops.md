@@ -43,6 +43,7 @@ Antje Finger | Evosoft (Siemens) | Sustainability Manager | | | | | | |
 Birthe Boehm | Siemens | Senior Key Expert Engineer | | | | | | |
 Mauricio Bitencourt | Siemens | Engagement Manager | | | | | | |
 Peter Dushkin | Accenture | Solutions Architect | | | | | | |
+Mohamed Toufik Ailane | Siemens | PhD Researcher | | | | | | |
 
 # How
 
