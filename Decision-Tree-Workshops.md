@@ -45,6 +45,7 @@ Mauricio Bitencourt | Siemens | Engagement Manager | N | | | | | |
 Peter Dushkin | Accenture | Solutions Architect | Y | | | | | |
 Mohamed Toufik Ailane | Siemens | PhD Researcher | Y | | | | | |
 Roberto Vergallo | University of Salento | Engineer | Y | | | | | |
+Ioannis Kolaxis | Accenture | Director | N | | | | | |
 
 # How
 
