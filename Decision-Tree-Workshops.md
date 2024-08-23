@@ -45,6 +45,7 @@ Mohamed Toufik Ailane | Siemens | PhD Researcher | Y | Y | | | Y | |
 Parul Jalota | Bloomberg | Group Engineering Manager | | | | |  | Y |
 Peter Dushkin | Accenture | Solutions Architect | Y | Y | Y | | Y | Y |
 Philipp Quaet-Faslem | Siemens | User Experience Designer | | | | | | |
+Robin Castellon | Amadeus | - | | | | | | |
 Roberto Vergallo | University of Salento | Engineer | Y | | | | | |
 Sreenivasan Lakshminarayanan | Amadeus | Lead Principal Engineer | Y | Y | Y | Y | Y | Y |
 Srinivasan Rakhunathan | Microsoft | Senior Program Manager | Y | Y | Y | Y | | Y |
