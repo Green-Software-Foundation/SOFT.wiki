@@ -28,7 +28,8 @@ https://github.com/Green-Software-Foundation/toss/discussions/21
 
 Participant | Member | Role | WS1 | WS2 | WS3 | WS4 | WS5 | WS6 |
 -- | -- | -- | -- | -- | -- | -- | -- | -- |
-Sean O'Keefe | Microsoft | TOSS Project Lead | Y | | | | | |
+Pindy Bhullar | UBS | TOSS Project Lead | Y | Y | Y | Y | Y | Y |
+Sean O'Keefe | Microsoft | TOSS Project Lead | Y | Y | Y | Y | Y | Y |
 Sean Mcilroy | GSF | TOSS Project Manager | Y | | | | | |
 Clemens Kunwald | Ausy Technologies | Senior Software Architect | Y | | | | | |
 Guillaume Bertello | Amadeus | Payment Engineering Ambassador | Y | | | | | |
