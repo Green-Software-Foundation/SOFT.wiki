@@ -31,23 +31,23 @@ Participant | Member | Role | WS1 | WS2 | WS3 | WS4 | WS5 | WS6 |
 Pindy Bhullar | UBS | TOSS Project Lead | Y | Y | Y | Y | Y | Y |
 Sean O'Keefe | Microsoft | TOSS Project Lead | Y | Y | Y | Y | Y | Y |
 Sean Mcilroy | GSF | TOSS Project Manager | Y | Y | | | | |
-Clemens Kunwald | Ausy Technologies | Senior Software Architect | Y | Y | | | | |
-Guillaume Bertello | Amadeus | Payment Engineering Ambassador | Y | Y | Y | | Y | Y |
-Leila Lhardy | Amadeus | Senior Product Owner | Y | Y | Y | | Y | |
-Florent Morel | Amadeus | GreenIT Practitioner | Y | | | | Y | Y |
-Sreenivasan Lakshminarayanan | Amadeus | Lead Principal Engineer | Y | Y | Y | Y | Y | Y |
-Daniel Vaughan | Mastercard | Director, Software Engineering | Y | | | | | Y |
-Héctor Tortosa | ThoughtWorks | Tech Lead | Y | Y | | Y | Y | |
-Srinivasan Rakhunathan | Microsoft | Senior Program Manager | Y | Y | Y | Y | | Y |
-Philipp Quaet-Faslem | Siemens | User Experience Designer | | | | | | |
 Antje Finger | Evosoft (Siemens) | Sustainability Manager | Y | | | | | |
-Birthe Boehm | Siemens | Senior Key Expert Engineer | Y | Y | Y | Y | Y | |
-Mauricio Bitencourt | Siemens | Engagement Manager | | | | | | |
-Peter Dushkin | Accenture | Solutions Architect | Y | Y | Y | | Y | Y |
-Mohamed Toufik Ailane | Siemens | PhD Researcher | Y | Y | | | Y | |
-Roberto Vergallo | University of Salento | Engineer | Y | | | | | |
+Birthe Boehm | Siemens | Senior Key Expert Engineer | Y | Y | Y | Y | Y | Y |
+Clemens Kunwald | Ausy Technologies | Senior Software Architect | Y | Y | | | | |
+Daniel Vaughan | Mastercard | Director, Software Engineering | Y | | | | | Y |
+Florent Morel | Amadeus | GreenIT Practitioner | Y | | | | Y | Y |
+Guillaume Bertello | Amadeus | Payment Engineering Ambassador | Y | Y | Y | | Y | Y |
+Héctor Tortosa | ThoughtWorks | Tech Lead | Y | Y | | Y | Y | |
+Leila Lhardy | Amadeus | Senior Product Owner | Y | Y | Y | | Y | |
 Ioannis Kolaxis | Accenture | Director | | Y | | | | Y |
+Mauricio Bitencourt | Siemens | Engagement Manager | | | | | | |
+Mohamed Toufik Ailane | Siemens | PhD Researcher | Y | Y | | | Y | |
 Parul Jalota | Bloomberg | Group Engineering Manager | | | | |  | Y |
+Peter Dushkin | Accenture | Solutions Architect | Y | Y | Y | | Y | Y |
+Philipp Quaet-Faslem | Siemens | User Experience Designer | | | | | | |
+Roberto Vergallo | University of Salento | Engineer | Y | | | | | |
+Sreenivasan Lakshminarayanan | Amadeus | Lead Principal Engineer | Y | Y | Y | Y | Y | Y |
+Srinivasan Rakhunathan | Microsoft | Senior Program Manager | Y | Y | Y | Y | | Y |
 
 # How
 
