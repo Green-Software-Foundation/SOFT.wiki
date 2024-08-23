@@ -30,7 +30,6 @@ Participant | Member | Role | WS1 | WS2 | WS3 | WS4 | WS5 | WS6 |
 -- | -- | -- | -- | -- | -- | -- | -- | -- |
 Pindy Bhullar | UBS | TOSS Project Lead | Y | Y | Y | Y | Y | Y |
 Sean O'Keefe | Microsoft | TOSS Project Lead | Y | Y | Y | Y | Y | Y |
-Sean Mcilroy | GSF | TOSS Project Manager | Y | Y | | | | |
 Antje Finger | Evosoft (Siemens) | Sustainability Manager | Y | | | | | |
 Birthe Boehm | Siemens | Senior Key Expert Engineer | Y | Y | Y | Y | Y | Y |
 Clemens Kunwald | Ausy Technologies | Senior Software Architect | Y | Y | | | | |
